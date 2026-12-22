@@ -1,0 +1,27 @@
+{
+  "date_creation": "2026-12-22T18:42:14.422935",
+  "derniere_observation": "2025-06-30T00:00:00",
+  "sans_calendrier": {
+    "changepoint_prior_scale": 0.01,
+    "seasonality_mode": "additive"
+  },
+  "avec_calendrier": {
+    "changepoint_prior_scale": 0.05,
+    "seasonality_mode": "additive",
+    "variables_calendrier": [
+      "ferie",
+      "veille_ferie",
+      "fetes_fin_annee",
+      "vacances_gb",
+      "vacances_es",
+      "vacances_fr",
+      "vacances_fr_zones",
+      "salon",
+      "congres"
+    ]
+  },
+  "hotels": [
+    "centre",
+    "ocean"
+  ]
+}
