@@ -4,8 +4,7 @@ scikit-learn==1.6.1
 matplotlib==3.9.2
 ipykernel==6.29.5
 prophet==1.6.0
+chronos-forecasting==2.3.2
+torch==2.16.0
 
-# PyTorch, version processeur seul (plus légère) :
-#   pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
-# La bibliothèque de l'architecture retenue (tâche 2) s'ajoute ici, avec sa version.
-# Le modèle de fondation (tâche 10) s'installe de préférence dans son propre environnement.
+# PyTorch est installé avec chronos-forecasting pour l'inférence CPU.
